@@ -1,0 +1,1003 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linen &amp; Lace — Artisanal Contemporary Fashion &amp; Accessories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#FAF7F2',
+        'card': '#FFFFFF',
+        'sand': '#E8E2D5',
+        'espresso': '#242220',
+        'muted': '#6F6A63',
+        'terracotta': '#B86B5A',
+        'on-terracotta': '#191715',
+        'terracotta-soft': '#FFEDE9',
+        'terracotta-deep': '#904B3C',
+        'on-terracotta-deep': '#FFFFFF',
+        'sage': '#6E7F6B',
+        'on-sage': '#091009',
+        'sage-soft': '#E3F6DE',
+        'sage-deep': '#3B4B39',
+        'on-sage-deep': '#FFFFFF',
+        'gold': '#C9A96E',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'primary': '#242220',
+        'on-primary': '#FFFFFF',
+        'surface': '#FAF7F2',
+        'on-surface': '#242220',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#EAE1D8',
+        'outline': '#E8E2D5',
+        'outline-variant': '#CEC5BD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.9; }
+      70% { transform: scale(1.45); opacity: 0; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    .hotspot-pulse::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      border: 1.5px solid #FAF7F2;
+      animation: pulse-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Strip -->
+  <div class="bg-espresso text-on-primary py-2 px-4 text-center">
+    <p id="announcement-text" class="text-body-sm font-body tracking-wide transition-opacity duration-state-change">
+      Complimentary Linen Pouch &amp; Wax-Sealed Note on orders above <span class="tabular-nums">₹2,999</span>  ·  Use code <span class="font-semibold text-gold">LINEN10</span> for 10% off your first edit
+    </p>
+  </div>
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <!-- Left: Bespoke SVG Logo -->
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0 group" aria-label="Linen and Lace Home">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M16 18C18 15 22 15 24 18" stroke="#6E7F6B" stroke-width="1.1" stroke-linecap="round"></path>
+          <circle cx="20" cy="9" r="1.2" fill="#C9A96E"></circle>
+          <circle cx="20" cy="31" r="1.2" fill="#C9A96E"></circle>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+
+      <!-- Center: Mega-Menu Links -->
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <div class="relative group py-5">
+          <a href="Shop.html?filter=new" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">New In</a>
+          <div class="hidden group-hover:grid grid-cols-4 gap-6 absolute left-1/2 -translate-x-1/2 top-full w-[760px] bg-card text-espresso border border-sand rounded-md p-6 shadow-lg z-50">
+            <div>
+              <p class="text-label-sm text-muted uppercase mb-3">Latest Capsules</p>
+              <ul class="space-y-2 text-body-md">
+                <li><a href="Shop.html?category=Linen%20Shirts" class="hover:text-terracotta-deep">Monsoon Flax Shirts</a></li>
+                <li><a href="Shop.html?category=Dresses" class="hover:text-terracotta-deep">Jaipur Lace Midis</a></li>
+                <li><a href="Drops.html" class="hover:text-terracotta-deep">The Monsoon Loom Drop</a></li>
+              </ul>
+            </div>
+            <div>
+              <p class="text-label-sm text-muted uppercase mb-3">By Fabric</p>
+              <ul class="space-y-2 text-body-md">
+                <li><a href="Shop.html?material=100%25%20Pure%20Linen" class="hover:text-terracotta-deep">100% Pure Linen</a></li>
+                <li><a href="Shop.html?material=Hand-Embroidered%20Lace" class="hover:text-terracotta-deep">Hand-Embroidered Lace</a></li>
+                <li><a href="Shop.html?material=Woven%20Rattan" class="hover:text-terracotta-deep">Woven Rattan</a></li>
+              </ul>
+            </div>
+            <div class="col-span-2 bg-surface-container-low rounded-md p-3 flex items-center gap-4">
+              <img src="images/image_1.png" alt="Featured Monsoon Lace Midi" class="w-20 h-24 object-cover rounded">
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm mb-1">160 GSM Flax</span>
+                <p class="font-headline text-headline-sm text-espresso">Jaipur Lace Midi</p>
+                <p class="text-body-sm text-muted tabular-nums mb-2">₹4,899</p>
+                <a href="ProductDetail.html?id=ll-02" class="text-label-md text-terracotta-deep underline">Explore Piece</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a href="Shop.html?category=Linen%20Shirts" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Clothing</a>
+        <a href="Shop.html?category=Woven%20Bags" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Accessories</a>
+        <a href="StyleStudio.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">The Edit</a>
+        <a href="Shop.html?material=Hand-Embroidered%20Lace" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Artisanal</a>
+        <a href="Drops.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Drops</a>
+        <a href="Shop.html?discount=20" class="text-label-lg text-terracotta-soft hover:text-ivory transition-colors">Sale</a>
+      </nav>
+
+      <!-- Smart Live Search Bar -->
+      <div class="relative flex-1 max-w-xs hidden md:block">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3 text-muted text-title-md" aria-hidden="true">search</span>
+          <input id="global-search-input" type="search" placeholder="Search linen shirts, lace, pearls..." aria-label="Search products" class="w-full rounded-full bg-card border border-sand pl-9 pr-4 py-1.5 text-body-sm text-espresso placeholder:text-muted focus:border-terracotta focus:ring-0">
+        </div>
+        <div id="global-search-dropdown" hidden class="absolute left-0 right-0 top-full mt-2 bg-card text-espresso border border-sand rounded-md shadow-lg p-3 z-50">
+          <p class="text-label-sm text-muted mb-2">Trending Queries</p>
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            <button type="button" class="search-chip px-2.5 py-1 rounded-full bg-surface-container-low text-body-sm text-espresso hover:bg-surface-container">Ivory Linen Shirt</button>
+            <button type="button" class="search-chip px-2.5 py-1 rounded-full bg-surface-container-low text-body-sm text-espresso hover:bg-surface-container">Hand-Loomed Scarf</button>
+            <button type="button" class="search-chip px-2.5 py-1 rounded-full bg-surface-container-low text-body-sm text-espresso hover:bg-surface-container">Pearl Drop Earrings</button>
+          </div>
+          <div id="global-search-results" class="space-y-2 max-h-60 overflow-y-auto"></div>
+        </div>
+      </div>
+
+      <!-- Right Action Icons -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="StyleStudio.html" title="Style Studio" aria-label="Style Studio" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">auto_awesome</span>
+        </a>
+        <a href="Account.html" title="Account and Admin" aria-label="Account and Admin" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">person</span>
+        </a>
+        <a href="Wishlist.html" title="Wishlist" aria-label="Wishlist" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">favorite</span>
+          <span id="nav-wishlist-badge" class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+        <button id="open-cart-drawer-btn" type="button" title="Shopping Bag" aria-label="Open Shopping Bag" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          <span id="nav-cart-badge" class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. Full-Width Hero Carousel -->
+    <section class="relative overflow-hidden border-b border-sand" aria-label="Featured Collections">
+      <div id="hero-slides" class="relative h-[540px] w-full">
+        <!-- Slide 1 -->
+        <div class="hero-slide absolute inset-0 transition-opacity duration-surface-enter opacity-100">
+          <img src="images/image_2.png" alt="Indian model in ivory pure linen shirt and lace midi in sunlit courtyard" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-espresso/35"></div>
+          <div class="absolute inset-0 max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col justify-center">
+            <div class="max-w-xl bg-ivory border border-sand rounded-md p-6 lg:p-8 shadow-md">
+              <span class="inline-block px-3 py-1 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm mb-3">Autumn–Monsoon Atelier &#39;26</span>
+              <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-espresso text-balance mb-3">Woven Slow. Worn Always.</h1>
+              <p class="text-body-lg text-muted text-pretty mb-6">Breathable 160 GSM single-origin flax paired with hand-embroidered Jaipur cotton lace. Crafted in small batches for sunlit days.</p>
+              <div class="flex flex-wrap items-center gap-3">
+                <a href="Shop.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors">
+                  <span class="text-label-lg">Shop the Collection</span>
+                </a>
+                <a href="StyleStudio.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-card text-espresso border border-sand hover:border-espresso transition-colors">
+                  <span class="text-label-lg">Build Your Set</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="hero-slide absolute inset-0 transition-opacity duration-surface-enter opacity-0 pointer-events-none">
+          <img src="images/image_3.png" alt="Woman in sand linen dress carrying woven rattan tote by coastal veranda" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-espresso/35"></div>
+          <div class="absolute inset-0 max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col justify-center">
+            <div class="max-w-xl bg-ivory border border-sand rounded-md p-6 lg:p-8 shadow-md">
+              <span class="inline-block px-3 py-1 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm mb-3">Coastal Linen Edit</span>
+              <h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-espresso text-balance mb-3">Sun-Washed Flax &amp; Rattan</h2>
+              <p class="text-body-lg text-muted text-pretty mb-6">Effortless silhouettes and hand-woven carryalls made for coastal verandas and unhurried afternoons.</p>
+              <div class="flex flex-wrap items-center gap-3">
+                <a href="Shop.html?category=Dresses" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors">
+                  <span class="text-label-lg">Explore Dresses</span>
+                </a>
+                <a href="Drops.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-card text-espresso border border-sand hover:border-espresso transition-colors">
+                  <span class="text-label-lg">Watch Lookbook Reels</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 3 -->
+        <div class="hero-slide absolute inset-0 transition-opacity duration-surface-enter opacity-0 pointer-events-none">
+          <img src="images/image_4.png" alt="Overhead flat-lay of hand-embroidered lace, linen textiles, and pearl earrings" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-espresso/35"></div>
+          <div class="absolute inset-0 max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col justify-center">
+            <div class="max-w-xl bg-ivory border border-sand rounded-md p-6 lg:p-8 shadow-md">
+              <span class="inline-block px-3 py-1 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm mb-3">Heirloom Objects</span>
+              <h2 class="font-headline text-display-lg-mobile lg:text-display-lg text-espresso text-balance mb-3">Sculpted Pearls &amp; Gold</h2>
+              <p class="text-body-lg text-muted text-pretty mb-6">Freshwater baroque pearls, brushed champagne gold chains, and linen-dial timepieces.</p>
+              <div class="flex flex-wrap items-center gap-3">
+                <a href="Shop.html?category=Chains" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors">
+                  <span class="text-label-lg">Shop Jewelry</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Arrows & Dots -->
+      <button id="hero-prev" type="button" aria-label="Previous slide" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-card/90 border border-sand flex items-center justify-center text-espresso hover:border-espresso">
+        <span class="material-symbols-outlined">chevron_left</span>
+      </button>
+      <button id="hero-next" type="button" aria-label="Next slide" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-card/90 border border-sand flex items-center justify-center text-espresso hover:border-espresso">
+        <span class="material-symbols-outlined">chevron_right</span>
+      </button>
+      <div class="absolute bottom-5 left-1/2 -translate-x-1/2 flex items-center gap-2">
+        <button type="button" data-slide="0" aria-label="Slide 1" class="hero-dot w-6 h-2 rounded-full bg-primary transition-all"></button>
+        <button type="button" data-slide="1" aria-label="Slide 2" class="hero-dot w-2 h-2 rounded-full bg-card/70 transition-all"></button>
+        <button type="button" data-slide="2" aria-label="Slide 3" class="hero-dot w-2 h-2 rounded-full bg-card/70 transition-all"></button>
+      </div>
+    </section>
+
+    <!-- 2. Quick Category Circles -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-10 border-b border-sand">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="font-headline text-headline-md text-espresso">Shop by Craft &amp; Category</h2>
+        <a href="Shop.html" class="text-label-lg text-terracotta-deep hover:underline">View All Pieces</a>
+      </div>
+      <div class="flex items-center gap-6 overflow-x-auto no-scrollbar pb-2">
+        <a href="Shop.html?category=Linen%20Shirts" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_5.png" alt="Linen Shirts" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Linen Shirts</span>
+        </a>
+        <a href="Shop.html?category=Dresses" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_6.png" alt="Dresses" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Dresses</span>
+        </a>
+        <a href="Shop.html?category=Woven%20Bags" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_7.png" alt="Woven Bags" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Woven Bags</span>
+        </a>
+        <a href="Shop.html?category=Scarves" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_8.png" alt="Scarves" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Scarves</span>
+        </a>
+        <a href="Shop.html?category=Rings" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_9.png" alt="Rings" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Rings</span>
+        </a>
+        <a href="Shop.html?category=Chains" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_10.png" alt="Chains" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Chains</span>
+        </a>
+        <a href="Shop.html?category=Watches" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_11.png" alt="Watches" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Watches</span>
+        </a>
+        <a href="Shop.html?category=Earrings" class="flex flex-col items-center gap-2.5 shrink-0 group">
+          <div class="w-24 h-24 rounded-full border border-sand p-1 bg-card group-hover:border-espresso transition-colors">
+            <img src="images/image_12.png" alt="Earrings" class="w-full h-full object-cover rounded-full">
+          </div>
+          <span class="text-label-md text-espresso">Earrings</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Deal of the Day Strip -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 border-b border-sand">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div class="flex items-center gap-4">
+          <h2 class="font-headline text-headline-lg text-espresso">Deal of the Day</h2>
+          <div class="flex items-center gap-1.5 tabular-nums">
+            <span class="text-body-sm text-muted mr-1">Ends in</span>
+            <span id="deal-hh" class="px-2.5 py-1 rounded bg-espresso text-on-primary text-label-md">04</span>
+            <span class="text-espresso font-semibold">:</span>
+            <span id="deal-mm" class="px-2.5 py-1 rounded bg-espresso text-on-primary text-label-md">38</span>
+            <span class="text-espresso font-semibold">:</span>
+            <span id="deal-ss" class="px-2.5 py-1 rounded bg-terracotta-deep text-on-terracotta-deep text-label-md">19</span>
+          </div>
+        </div>
+        <a href="Shop.html?discount=20" class="text-label-lg text-terracotta-deep hover:underline">Shop All Offers</a>
+      </div>
+
+      <div id="deal-carousel" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- 4. Worn in the Wild — Shoppable Lookbook Grid -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 border-b border-sand">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-label-sm text-terracotta-deep uppercase tracking-widest">Shoppable Lookbook</span>
+          <h2 class="font-headline text-headline-lg text-espresso mt-1">Worn in the Wild</h2>
+        </div>
+        <p class="text-body-md text-muted max-w-md">Tap any pulsing pin to inspect the garment, choose your size, and add it directly to your bag.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Main Tall Lookbook Card with Interactive Hotspots -->
+        <div class="lg:col-span-7 relative rounded-md overflow-hidden border border-sand bg-card h-[520px]">
+          <img src="images/image_13.png" alt="Woman wearing ivory linen co-ord set and woven rattan bag in Jaipur courtyard" class="w-full h-full object-cover">
+          <!-- Hotspot 1: Ivory Linen Shirt -->
+          <button type="button" data-hotspot="ll-01" aria-label="Inspect Ivory Pure Linen Shirt" style="top: 34%; left: 48%;" class="hotspot-pin hotspot-pulse absolute w-7 h-7 rounded-full bg-terracotta-deep text-on-terracotta-deep flex items-center justify-center shadow-md hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-body-md">add</span>
+          </button>
+          <!-- Hotspot 2: Woven Rattan Tote -->
+          <button type="button" data-hotspot="ll-05" aria-label="Inspect Woven Rattan Tote" style="top: 58%; left: 62%;" class="hotspot-pin hotspot-pulse absolute w-7 h-7 rounded-full bg-terracotta-deep text-on-terracotta-deep flex items-center justify-center shadow-md hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-body-md">add</span>
+          </button>
+          <!-- Hotspot 3: Pearl Drop Earrings -->
+          <button type="button" data-hotspot="ll-07" aria-label="Inspect Pearl Drop Earrings" style="top: 19%; left: 46%;" class="hotspot-pin hotspot-pulse absolute w-7 h-7 rounded-full bg-terracotta-deep text-on-terracotta-deep flex items-center justify-center shadow-md hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-body-md">add</span>
+          </button>
+
+          <!-- Floating Hotspot Popover -->
+          <div id="hotspot-popover" hidden class="absolute bottom-4 left-4 right-4 sm:right-auto sm:w-80 bg-card border border-sand rounded-md p-4 shadow-xl z-20">
+            <div class="flex items-start gap-3">
+              <img id="hs-img" src alt class="w-16 h-20 object-cover rounded">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-start justify-between gap-2">
+                  <h3 id="hs-title" class="font-title text-title-md text-espresso truncate"></h3>
+                  <button id="hs-close" type="button" aria-label="Close popover" class="text-muted hover:text-espresso">
+                    <span class="material-symbols-outlined text-title-md">close</span>
+                  </button>
+                </div>
+                <p id="hs-price" class="text-body-md font-semibold text-espresso tabular-nums mt-0.5"></p>
+                <div id="hs-sizes" class="flex flex-wrap gap-1.5 mt-2"></div>
+                <button id="hs-add-btn" type="button" class="mt-3 w-full py-2 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-md hover:bg-espresso hover:text-on-primary transition-colors">Add to Bag</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary Lookbook Pair -->
+        <div class="lg:col-span-5 grid grid-cols-1 gap-6">
+          <div class="relative rounded-md overflow-hidden border border-sand bg-card h-[248px]">
+            <img src="images/image_1.png" alt="Jaipur Lace Midi in sunlit garden" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-espresso/25 flex items-end p-5">
+              <div class="bg-ivory/95 border border-sand rounded-md p-3.5 w-full flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-headline text-headline-sm text-espresso">Jaipur Lace Midi</p>
+                  <p class="text-body-sm text-muted tabular-nums">Hand-Embroidered · ₹4,899</p>
+                </div>
+                <a href="ProductDetail.html?id=ll-02" class="px-4 py-2 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary text-label-md shrink-0 transition-colors">Shop Piece</a>
+              </div>
+            </div>
+          </div>
+          <div class="relative rounded-md overflow-hidden border border-sand bg-card h-[248px]">
+            <img src="images/image_14.png" alt="Macro 160 GSM flax and floral lace stitch" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-espresso/25 flex items-end p-5">
+              <div class="bg-ivory/95 border border-sand rounded-md p-3.5 w-full flex items-center justify-between gap-3">
+                <div>
+                  <p class="font-headline text-headline-sm text-espresso">160 GSM Flax &amp; Lace</p>
+                  <p class="text-body-sm text-muted">Explore our artisanal fabric weave</p>
+                </div>
+                <a href="StyleStudio.html" class="px-4 py-2 rounded-full bg-card text-espresso border border-sand text-label-md shrink-0 hover:border-espresso">Style Studio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Personalization Banner ("What's Your Vibe?") + Dynamic Curated Row -->
+    <section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 border-b border-sand">
+      <div class="bg-surface-container-low border border-sand rounded-lg p-6 lg:p-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+        <div class="max-w-xl">
+          <span class="inline-block px-3 py-1 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm mb-3">Personal Atelier Edit</span>
+          <h2 id="vibe-banner-title" class="font-headline text-headline-lg text-espresso mb-2">What&#39;s Your Linen &amp; Lace Vibe?</h2>
+          <p id="vibe-banner-desc" class="text-body-md text-muted">Take our 3-step tactile quiz to unlock your curated aesthetic — Minimal, Coastal, Artisanal, or Classic — and see matching pieces across the boutique.</p>
+        </div>
+        <button id="open-vibe-quiz-btn" type="button" class="px-7 py-3.5 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors shrink-0">
+          <span class="text-label-lg">Take the 3-Step Quiz</span>
+        </button>
+      </div>
+
+      <!-- Dynamically populated once quiz is completed -->
+      <div id="vibe-curated-section" hidden class="mt-10">
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-3">
+            <h3 id="vibe-curated-heading" class="font-headline text-headline-md text-espresso">Picked for Your Aesthetic</h3>
+            <span id="vibe-curated-badge" class="px-3 py-1 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm"></span>
+          </div>
+          <a href="Shop.html" class="text-label-lg text-terracotta-deep hover:underline">See All Matches</a>
+        </div>
+        <div id="vibe-curated-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 6. Recently Viewed Strip -->
+    <section id="recently-viewed-section" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="font-headline text-headline-md text-espresso">Recently Viewed</h2>
+        <span class="text-body-sm text-muted">Saved to your local atelier session</span>
+      </div>
+      <div id="recently-viewed-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-6"></div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="bg-espresso text-ivory border-t border-espresso mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Stacked Logo & Tagline -->
+      <div class="space-y-3">
+        <div class="flex items-center gap-2">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+        </div>
+        <p class="font-headline italic text-body-lg text-sand">Woven Slow. Worn Always.</p>
+        <p class="text-body-sm text-outline-variant">Crafted in Jaipur &amp; Bengaluru from 100% pure flax linen and hand-embroidered cotton lace.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Boutique</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Shop.html" class="hover:text-terracotta-soft transition-colors">All Collections</a></li>
+          <li><a href="StyleStudio.html" class="hover:text-terracotta-soft transition-colors">Style Studio</a></li>
+          <li><a href="Drops.html" class="hover:text-terracotta-soft transition-colors">Monsoon Loom Drops</a></li>
+          <li><a href="ProductDetail.html?id=ll-01" class="hover:text-terracotta-soft transition-colors">Size &amp; Craft Guide</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care -->
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Customer Care</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Track Your Order</a></li>
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Returns &amp; Exchanges</a></li>
+          <li><a href="AuthAdmin.html" class="hover:text-terracotta-soft transition-colors">Sign In / Seller Admin</a></li>
+          <li><a href="Cart.html" class="hover:text-terracotta-soft transition-colors">Shopping Bag</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter Signup -->
+      <div>
+        <p class="text-label-lg text-ivory mb-2">Join the Atelier List</p>
+        <p class="text-body-sm text-outline-variant mb-3">10% off your first order &amp; early access to small-batch drops.</p>
+        <form id="newsletter-form" class="flex gap-2">
+          <input id="newsletter-email" type="email" required placeholder="you@atelier.in" aria-label="Email for newsletter" class="flex-1 rounded-full bg-card border border-sand px-3.5 py-2 text-body-sm text-espresso placeholder:text-muted focus:border-terracotta focus:ring-0">
+          <button type="submit" class="px-4 py-2 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-md hover:bg-terracotta hover:text-on-terracotta transition-colors">Join</button>
+        </form>
+        <p id="newsletter-msg" hidden class="text-body-sm text-sage-soft mt-2">Welcome to the Atelier List. Use code LINEN10 at checkout.</p>
+        <div class="flex flex-wrap gap-1.5 mt-4">
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">UPI</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Visa</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Mastercard</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">RuPay</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Social Proof Toast -->
+  <div id="social-proof-toast" class="fixed bottom-5 left-5 z-30 bg-card border border-sand rounded-full px-4 py-2.5 shadow-lg flex items-center gap-3 max-w-sm">
+    <span class="w-2 h-2 rounded-full bg-terracotta-deep shrink-0"></span>
+    <p id="social-proof-text" class="text-body-sm text-espresso">4 people in Mumbai are viewing the Jaipur Lace Midi</p>
+    <button id="dismiss-social-toast" type="button" aria-label="Dismiss notification" class="text-muted hover:text-espresso shrink-0">
+      <span class="material-symbols-outlined text-body-md">close</span>
+    </button>
+  </div>
+
+  <!-- Floating Mini-Cart Drawer -->
+  <div id="mini-cart-backdrop" hidden class="fixed inset-0 bg-espresso/40 z-50 flex justify-end">
+    <aside class="w-full max-w-md bg-card min-h-[1024px] border-l border-sand flex flex-col shadow-2xl" aria-label="Mini Shopping Bag" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <header class="p-5 border-b border-sand flex items-center justify-between">
+        <h2 class="font-headline text-headline-md text-espresso">Your Shopping Bag</h2>
+        <button id="close-cart-drawer-btn" type="button" aria-label="Close bag" class="w-8 h-8 rounded-full border border-sand flex items-center justify-center text-espresso hover:border-espresso">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </header>
+      <div class="px-5 py-3 bg-surface-container-low border-b border-sand">
+        <p id="drawer-shipping-text" class="text-body-sm text-espresso mb-1.5">Add ₹2,999 more for Free Express Shipping</p>
+        <div class="w-full h-1.5 bg-sand rounded-full overflow-hidden">
+          <div id="drawer-shipping-bar" class="h-full bg-terracotta-deep transition-all duration-surface-enter" style="width: 0%;"></div>
+        </div>
+      </div>
+      <div id="drawer-cart-items" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+      <footer class="p-5 border-t border-sand bg-ivory space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-body-md text-muted">Subtotal</span>
+          <span id="drawer-subtotal" class="text-title-lg text-espresso tabular-nums">₹0</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="Cart.html" class="py-3 px-4 rounded-full border border-sand bg-card text-center text-label-lg text-espresso hover:border-espresso">View Full Bag</a>
+          <a href="Checkout.html" class="py-3 px-4 rounded-full bg-terracotta-deep text-center text-label-lg text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors">Proceed to Checkout</a>
+        </div>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- What's Your Vibe? 3-Step Quiz Modal -->
+  <dialog id="vibe-quiz-modal" class="bg-card text-espresso border border-sand rounded-lg p-6 max-w-lg w-full shadow-2xl backdrop:bg-espresso/40">
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-sand">
+      <div>
+        <span id="quiz-step-label" class="text-label-sm text-terracotta-deep uppercase">Step 1 of 3</span>
+        <h2 class="font-headline text-headline-md text-espresso mt-0.5">What&#39;s Your Vibe?</h2>
+      </div>
+      <button id="close-quiz-btn" type="button" aria-label="Close quiz" class="w-8 h-8 rounded-full border border-sand flex items-center justify-center text-espresso">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+    <div id="quiz-body" class="py-5 space-y-3"></div>
+  </dialog>
+
+  <script data-stitch-original-script="30560a694b5db49e===../../images/prod_linen_shirt_ivory.jpg|||cb68225288ae8e7e===../../images/prod_linen_shirt_ivory_alt.jpg|||917d09a611afbbc3===../../images/prod_lace_midi_dress.jpg|||f78ed43d3cc713d9===../../images/prod_lace_midi_dress_alt.jpg|||5949e21d8ad6e727===../../images/prod_terracotta_tunic.jpg|||5949e21d8ad6e727===../../images/prod_terracotta_tunic.jpg|||85d16b4686c5901d===../../images/prod_sage_wrap_dress.jpg|||85d16b4686c5901d===../../images/prod_sage_wrap_dress.jpg|||9a4eb506ca0a6d5d===../../images/prod_woven_rattan_tote.jpg|||9a4eb506ca0a6d5d===../../images/prod_woven_rattan_tote.jpg|||e6af69adefe79ade===../../images/prod_handloomed_scarf.jpg|||e6af69adefe79ade===../../images/prod_handloomed_scarf.jpg|||7ccf95b892fabb0a===../../images/prod_pearl_drop_earrings.jpg|||7ccf95b892fabb0a===../../images/prod_pearl_drop_earrings.jpg|||8bbe080d0f4d89e4===../../images/prod_gold_signet_ring.jpg|||8bbe080d0f4d89e4===../../images/prod_gold_signet_ring.jpg|||5d6765728317c3e8===../../images/prod_heirloom_chain.jpg|||5d6765728317c3e8===../../images/prod_heirloom_chain.jpg|||15a40d664782ab9f===../../images/prod_minimal_watch.jpg|||15a40d664782ab9f===../../images/prod_minimal_watch.jpg|||af7f8cfa9ea147ae===../../images/prod_charcoal_trousers.jpg|||af7f8cfa9ea147ae===../../images/prod_charcoal_trousers.jpg|||420d0cbec7c730ff===../../images/prod_dusty_rose_blouse.jpg|||420d0cbec7c730ff===../../images/prod_dusty_rose_blouse.jpg">
+    (function () {
+      const CATALOG = [
+        { id: 'll-01', title: 'Ivory Pure Linen Shirt', category: 'Linen Shirts', price: 2899, mrp: 3499, discount: 17, rating: 4.9, reviews: 142, material: '100% Pure Linen', gsm: '160 GSM Flax', color: 'Ivory', vibe: 'Minimal', sizes: ['XS', 'S', 'M', 'L', 'XL'], img: 'images/image_5.png', imgAlt: 'images/image_15.png', stock: 12 },
+        { id: 'll-02', title: 'Jaipur Lace Midi Dress', category: 'Dresses', price: 4899, mrp: 6299, discount: 22, rating: 4.8, reviews: 98, material: 'Hand-Embroidered Lace', gsm: 'Hand-Loomed Cotton', color: 'Ivory', vibe: 'Artisanal', sizes: ['XS', 'S', 'M', 'L'], img: 'images/image_6.png', imgAlt: 'images/image_1.png', stock: 4 },
+        { id: 'll-03', title: 'Terracotta Flax Tunic', category: 'Linen Shirts', price: 3199, mrp: 3999, discount: 20, rating: 4.7, reviews: 64, material: '100% Pure Linen', gsm: '170 GSM Flax', color: 'Terracotta', vibe: 'Artisanal', sizes: ['S', 'M', 'L', 'XL'], img: 'images/image_3.png', imgAlt: 'images/image_3.png', stock: 9 },
+        { id: 'll-04', title: 'Botanical Sage Wrap Dress', category: 'Dresses', price: 4499, mrp: 5499, discount: 18, rating: 4.9, reviews: 87, material: '100% Pure Linen', gsm: '155 GSM Linen', color: 'Sage', vibe: 'Coastal', sizes: ['XS', 'S', 'M', 'L'], img: 'images/image_18.png', imgAlt: 'images/image_18.png', stock: 7 },
+        { id: 'll-05', title: 'Woven Rattan & Linen Tote', category: 'Woven Bags', price: 3499, mrp: 4299, discount: 19, rating: 4.8, reviews: 112, material: 'Woven Rattan', gsm: 'Hand-Braided Cane', color: 'Sand', vibe: 'Coastal', sizes: ['One Size'], img: 'images/image_7.png', imgAlt: 'images/image_7.png', stock: 6 },
+        { id: 'll-06', title: 'Hand-Loomed Striped Scarf', category: 'Scarves', price: 1899, mrp: 2499, discount: 24, rating: 4.6, reviews: 53, material: 'Cotton Blend', gsm: '110 GSM Mul-Linen', color: 'Sand', vibe: 'Classic', sizes: ['One Size'], img: 'images/image_8.png', imgAlt: 'images/image_8.png', stock: 15 },
+        { id: 'll-07', title: 'Baroque Pearl Drop Earrings', category: 'Earrings', price: 2199, mrp: 2799, discount: 21, rating: 4.9, reviews: 76, material: 'Sterling Silver', gsm: '925 Silver & Pearl', color: 'Ivory', vibe: 'Classic', sizes: ['One Size'], img: 'images/image_12.png', imgAlt: 'images/image_12.png', stock: 8 },
+        { id: 'll-08', title: 'Champagne Signet Band Ring', category: 'Rings', price: 1499, mrp: 1999, discount: 25, rating: 4.7, reviews: 41, material: 'Sterling Silver', gsm: '18K Vermeil', color: 'Champagne Gold', vibe: 'Minimal', sizes: ['6', '7', '8'], img: 'images/image_9.png', imgAlt: 'images/image_9.png', stock: 10 },
+        { id: 'll-09', title: 'Heirloom Herringbone Chain', category: 'Chains', price: 2699, mrp: 3299, discount: 18, rating: 4.8, reviews: 69, material: 'Sterling Silver', gsm: '18K Gold Vermeil', color: 'Champagne Gold', vibe: 'Classic', sizes: ['16"', '18"', '20"'], img: 'images/image_10.png', imgAlt: 'images/image_10.png', stock: 5 },
+        { id: 'll-10', title: 'Linen-Dial Atelier Watch', category: 'Watches', price: 7499, mrp: 8999, discount: 17, rating: 4.9, reviews: 34, material: 'Sterling Silver', gsm: 'Sapphire Glass', color: 'Champagne Gold', vibe: 'Minimal', sizes: ['36mm'], img: 'images/image_11.png', imgAlt: 'images/image_11.png', stock: 3 },
+        { id: 'll-11', title: 'Charcoal Wide-Leg Trousers', category: 'Linen Shirts', price: 3299, mrp: 4199, discount: 21, rating: 4.8, reviews: 58, material: '100% Pure Linen', gsm: '190 GSM Twill', color: 'Charcoal', vibe: 'Minimal', sizes: ['XS', 'S', 'M', 'L', 'XL'], img: 'images/image_16.png', imgAlt: 'images/image_16.png', stock: 11 },
+        { id: 'll-12', title: 'Dusty Rose Lace Blouse', category: 'Linen Shirts', price: 2599, mrp: 3299, discount: 21, rating: 4.7, reviews: 49, material: 'Hand-Embroidered Lace', gsm: '145 GSM Linen', color: 'Dusty Rose', vibe: 'Artisanal', sizes: ['XS', 'S', 'M', 'L'], img: 'images/image_4.png', imgAlt: 'images/image_4.png', stock: 7 }
+      ];
+
+      function readStore(key, fallback) {
+        try {
+          const val = localStorage.getItem(key);
+          return val ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function writeStore(key, val) {
+        try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
+      }
+
+      let cart = readStore('ll_cart', [
+        { id: 'll-01', size: 'M', color: 'Ivory', qty: 1 }
+      ]);
+      let wishlist = readStore('ll_wishlist', ['ll-02', 'll-05', 'll-07']);
+      let recentIds = readStore('ll_recent', ['ll-01', 'll-02', 'll-05', 'll-09']);
+      let userVibe = readStore('ll_vibe', null);
+
+      function formatINR(n) {
+        return '₹' + Number(n).toLocaleString('en-IN');
+      }
+
+      function syncBadges() {
+        const totalQty = cart.reduce((s, item) => s + item.qty, 0);
+        document.getElementById('nav-cart-badge').textContent = totalQty;
+        document.getElementById('nav-wishlist-badge').textContent = wishlist.length;
+      }
+
+      function renderDrawer() {
+        const container = document.getElementById('drawer-cart-items');
+        let subtotal = 0;
+        if (!cart.length) {
+          container.innerHTML = '<p class="text-body-md text-muted text-center py-10">Your bag is currently empty.</p>';
+        } else {
+          container.innerHTML = cart.map((item, idx) => {
+            const p = CATALOG.find(x => x.id === item.id) || CATALOG[0];
+            subtotal += p.price * item.qty;
+            return `
+              <div class="flex gap-3 p-3 rounded-md border border-sand bg-ivory">
+                <img src="${p.img}" alt="${p.title}" class="w-16 h-20 object-cover rounded">
+                <div class="flex-1 min-w-0">
+                  <p class="font-title text-title-md text-espresso truncate">${p.title}</p>
+                  <p class="text-body-sm text-muted">Size: ${item.size} · ${p.color}</p>
+                  <div class="flex items-center justify-between mt-2">
+                    <div class="inline-flex items-center border border-sand rounded-full bg-card">
+                      <button type="button" data-qty-idx="${idx}" data-delta="-1" class="px-2.5 py-0.5 text-body-md text-espresso">-</button>
+                      <span class="px-2 text-body-sm tabular-nums">${item.qty}</span>
+                      <button type="button" data-qty-idx="${idx}" data-delta="1" class="px-2.5 py-0.5 text-body-md text-espresso">+</button>
+                    </div>
+                    <span class="text-body-md font-semibold text-espresso tabular-nums">${formatINR(p.price * item.qty)}</span>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('');
+        }
+        document.getElementById('drawer-subtotal').textContent = formatINR(subtotal);
+        const freeThreshold = 2999;
+        const pct = Math.min(100, Math.round((subtotal / freeThreshold) * 100));
+        const bar = document.getElementById('drawer-shipping-bar');
+        const txt = document.getElementById('drawer-shipping-text');
+        bar.style.width = pct + '%';
+        if (subtotal >= freeThreshold) {
+          bar.className = 'h-full bg-sage transition-all duration-surface-enter';
+          txt.textContent = 'Complimentary Express Shipping unlocked!';
+        } else {
+          bar.className = 'h-full bg-terracotta-deep transition-all duration-surface-enter';
+          txt.textContent = `Add ${formatINR(freeThreshold - subtotal)} more for Free Express Shipping`;
+        }
+      }
+
+      function addToBag(id, size) {
+        const p = CATALOG.find(x => x.id === id);
+        if (!p) return;
+        const chosenSize = size || p.sizes[0];
+        const existing = cart.find(c => c.id === id && c.size === chosenSize);
+        if (existing) existing.qty += 1;
+        else cart.push({ id, size: chosenSize, color: p.color, qty: 1 });
+        writeStore('ll_cart', cart);
+        syncBadges();
+        renderDrawer();
+        document.getElementById('mini-cart-backdrop').hidden = false;
+      }
+
+      document.getElementById('drawer-cart-items').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-qty-idx]');
+        if (!btn) return;
+        const idx = Number(btn.dataset.qtyIdx);
+        const delta = Number(btn.dataset.delta);
+        cart[idx].qty += delta;
+        if (cart[idx].qty <= 0) cart.splice(idx, 1);
+        writeStore('ll_cart', cart);
+        syncBadges();
+        renderDrawer();
+      });
+
+      document.getElementById('open-cart-drawer-btn').addEventListener('click', () => {
+        renderDrawer();
+        document.getElementById('mini-cart-backdrop').hidden = false;
+      });
+      document.getElementById('close-cart-drawer-btn').addEventListener('click', () => {
+        document.getElementById('mini-cart-backdrop').hidden = true;
+      });
+
+      // Deal of the Day Cards
+      const dealIds = ['ll-02', 'll-06', 'll-08', 'll-03'];
+      document.getElementById('deal-carousel').innerHTML = dealIds.map((id, i) => {
+        const p = CATALOG.find(x => x.id === id);
+        const claimed = [78, 64, 82, 71][i];
+        return `
+          <article class="bg-card border border-sand rounded-md overflow-hidden flex flex-col hover:shadow-md transition-shadow">
+            <a href="ProductDetail.html?id=${p.id}" class="relative block h-64 overflow-hidden">
+              <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm tabular-nums">${p.discount}% OFF</span>
+            </a>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <p class="text-label-sm text-sage-deep">${p.gsm}</p>
+                <h3 class="font-title text-title-md text-espresso mt-0.5">${p.title}</h3>
+                <div class="flex items-baseline gap-2 mt-1 tabular-nums">
+                  <span class="text-title-md font-semibold text-espresso">${formatINR(p.price)}</span>
+                  <span class="text-body-sm text-muted line-through">${formatINR(p.mrp)}</span>
+                </div>
+              </div>
+              <div>
+                <div class="flex justify-between text-label-sm text-muted mb-1 tabular-nums">
+                  <span>${claimed}% claimed</span>
+                  <span>Only ${p.stock} left</span>
+                </div>
+                <div class="w-full h-1.5 bg-sand rounded-full overflow-hidden mb-3">
+                  <div class="h-full bg-terracotta-deep" style="width: ${claimed}%;"></div>
+                </div>
+                <button type="button" data-add-id="${p.id}" class="w-full py-2 rounded-full bg-primary text-on-primary text-label-md hover:bg-terracotta-deep transition-colors">Add to Bag</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.addEventListener('click', (e) => {
+        const addBtn = e.target.closest('[data-add-id]');
+        if (addBtn) addToBag(addBtn.dataset.addId);
+      });
+
+      // Live Deal Countdown
+      let secondsLeft = 4 * 3600 + 38 * 60 + 19;
+      setInterval(() => {
+        secondsLeft = secondsLeft > 0 ? secondsLeft - 1 : 14400;
+        const h = String(Math.floor(secondsLeft / 3600)).padStart(2, '0');
+        const m = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, '0');
+        const s = String(secondsLeft % 60).padStart(2, '0');
+        document.getElementById('deal-hh').textContent = h;
+        document.getElementById('deal-mm').textContent = m;
+        document.getElementById('deal-ss').textContent = s;
+      }, 1000);
+
+      // Hero Carousel
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('.hero-dot');
+      function showSlide(idx) {
+        currentSlide = (idx + slides.length) % slides.length;
+        slides.forEach((s, i) => {
+          s.classList.toggle('opacity-100', i === currentSlide);
+          s.classList.toggle('opacity-0', i !== currentSlide);
+          s.classList.toggle('pointer-events-none', i !== currentSlide);
+        });
+        dots.forEach((d, i) => {
+          d.classList.toggle('w-6', i === currentSlide);
+          d.classList.toggle('bg-primary', i === currentSlide);
+          d.classList.toggle('w-2', i !== currentSlide);
+          d.classList.toggle('bg-card/70', i !== currentSlide);
+        });
+      }
+      document.getElementById('hero-prev').addEventListener('click', () => showSlide(currentSlide - 1));
+      document.getElementById('hero-next').addEventListener('click', () => showSlide(currentSlide + 1));
+      dots.forEach(d => d.addEventListener('click', () => showSlide(Number(d.dataset.slide))));
+      setInterval(() => showSlide(currentSlide + 1), 5000);
+
+      // Hotspot Popover
+      let activeHotspotProduct = null;
+      let activeHotspotSize = null;
+      document.querySelectorAll('.hotspot-pin').forEach(pin => {
+        pin.addEventListener('click', () => {
+          const p = CATALOG.find(x => x.id === pin.dataset.hotspot);
+          if (!p) return;
+          activeHotspotProduct = p;
+          activeHotspotSize = p.sizes[0];
+          document.getElementById('hs-img').src = p.img;
+          document.getElementById('hs-title').textContent = p.title;
+          document.getElementById('hs-price').textContent = formatINR(p.price);
+          document.getElementById('hs-sizes').innerHTML = p.sizes.map((sz, i) => `
+            <button type="button" data-hs-size="${sz}" class="px-2.5 py-0.5 rounded-full border ${i === 0 ? 'border-espresso bg-espresso text-on-primary' : 'border-sand text-espresso'} text-label-sm">${sz}</button>
+          `).join('');
+          document.getElementById('hotspot-popover').hidden = false;
+        });
+      });
+      document.getElementById('hs-sizes').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-hs-size]');
+        if (!btn) return;
+        activeHotspotSize = btn.dataset.hsSize;
+        document.querySelectorAll('#hs-sizes button').forEach(b => {
+          const active = b.dataset.hsSize === activeHotspotSize;
+          b.className = `px-2.5 py-0.5 rounded-full border text-label-sm ${active ? 'border-espresso bg-espresso text-on-primary' : 'border-sand text-espresso'}`;
+        });
+      });
+      document.getElementById('hs-add-btn').addEventListener('click', () => {
+        if (activeHotspotProduct) {
+          addToBag(activeHotspotProduct.id, activeHotspotSize);
+          document.getElementById('hotspot-popover').hidden = true;
+        }
+      });
+      document.getElementById('hs-close').addEventListener('click', () => {
+        document.getElementById('hotspot-popover').hidden = true;
+      });
+
+      // Vibe Quiz Modal
+      const QUIZ_STEPS = [
+        { q: '1. Choose your ideal weekend escape', opts: [
+          { label: 'Coastal Villa', vibe: 'Coastal', desc: 'Sunlit verandas & ocean breeze' },
+          { label: 'Heritage Courtyard', vibe: 'Artisanal', desc: 'Sandstone arches & heirloom textiles' },
+          { label: 'Quiet City Café', vibe: 'Classic', desc: 'Tailored silhouettes & timeless pearls' },
+          { label: 'Minimal Studio', vibe: 'Minimal', desc: 'Architectural lines & raw flax' }
+        ]},
+        { q: '2. Select your go-to palette', opts: [
+          { label: 'Warm Ivory & Sand', vibe: 'Minimal', desc: 'Undyed flax and travertine tones' },
+          { label: 'Terracotta & Earth', vibe: 'Artisanal', desc: 'Sun-baked clay and warm rust' },
+          { label: 'Sage & Botanical', vibe: 'Coastal', desc: 'Eucalyptus leaf and seafoam' },
+          { label: 'Crisp Monochrome', vibe: 'Classic', desc: 'Espresso ink and pure cream' }
+        ]},
+        { q: '3. Pick your signature craft detail', opts: [
+          { label: 'Hand-Embroidered Lace', vibe: 'Artisanal', desc: 'Intricate Jaipur needlework' },
+          { label: 'Pure Crisp Linen', vibe: 'Minimal', desc: '160 GSM breathable weave' },
+          { label: 'Sculptural Silver & Pearl', vibe: 'Classic', desc: 'Baroque freshwater pearls' },
+          { label: 'Woven Rattan', vibe: 'Coastal', desc: 'Hand-braided natural cane' }
+        ]}
+      ];
+      let quizStep = 0;
+      let quizPicks = [];
+      const quizModal = document.getElementById('vibe-quiz-modal');
+
+      function renderQuizStep() {
+        const s = QUIZ_STEPS[quizStep];
+        document.getElementById('quiz-step-label').textContent = `Step ${quizStep + 1} of 3`;
+        document.getElementById('quiz-body').innerHTML = `
+          <p class="font-title text-title-lg text-espresso mb-3">${s.q}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            ${s.opts.map(o => `
+              <button type="button" data-quiz-vibe="${o.vibe}" class="text-left p-4 rounded-md border border-sand bg-ivory hover:border-espresso transition-colors">
+                <p class="font-title text-title-md text-espresso">${o.label}</p>
+                <p class="text-body-sm text-muted mt-0.5">${o.desc}</p>
+              </button>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      document.getElementById('open-vibe-quiz-btn').addEventListener('click', () => {
+        quizStep = 0;
+        quizPicks = [];
+        renderQuizStep();
+        quizModal.showModal();
+      });
+      document.getElementById('close-quiz-btn').addEventListener('click', () => quizModal.close());
+      document.getElementById('quiz-body').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-quiz-vibe]');
+        if (!btn) return;
+        quizPicks.push(btn.dataset.quizVibe);
+        if (quizStep < 2) {
+          quizStep += 1;
+          renderQuizStep();
+        } else {
+          userVibe = quizPicks[2];
+          writeStore('ll_vibe', userVibe);
+          quizModal.close();
+          renderVibeSection();
+        }
+      });
+
+      function renderVibeSection() {
+        if (!userVibe) return;
+        document.getElementById('vibe-banner-title').textContent = `Your Curated Vibe: ${userVibe}`;
+        document.getElementById('vibe-banner-desc').textContent = `We've highlighted ${userVibe} pieces across the boutique with a "Matches Your Vibe" badge.`;
+        document.getElementById('vibe-curated-section').hidden = false;
+        document.getElementById('vibe-curated-badge').textContent = `Matches Your Vibe · ${userVibe}`;
+        const matches = CATALOG.filter(p => p.vibe === userVibe).slice(0, 4);
+        document.getElementById('vibe-curated-grid').innerHTML = matches.map(p => `
+          <article class="bg-card border border-sand rounded-md overflow-hidden flex flex-col">
+            <a href="ProductDetail.html?id=${p.id}" class="relative block h-64">
+              <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-sage-soft text-sage-deep text-label-sm">Matches Your Vibe</span>
+            </a>
+            <div class="p-4 flex items-center justify-between gap-2">
+              <div>
+                <h4 class="font-title text-title-md text-espresso">${p.title}</h4>
+                <p class="text-body-sm text-muted tabular-nums">${formatINR(p.price)}</p>
+              </div>
+              <button type="button" data-add-id="${p.id}" class="px-3.5 py-1.5 rounded-full bg-primary text-on-primary text-label-sm">Add</button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      // Recently Viewed
+      document.getElementById('recently-viewed-grid').innerHTML = recentIds.slice(0, 4).map(id => {
+        const p = CATALOG.find(x => x.id === id) || CATALOG[0];
+        return `
+          <a href="ProductDetail.html?id=${p.id}" class="bg-card border border-sand rounded-md overflow-hidden hover:border-espresso transition-colors block">
+            <img src="${p.img}" alt="${p.title}" class="w-full h-56 object-cover">
+            <div class="p-3.5">
+              <p class="font-title text-title-md text-espresso truncate">${p.title}</p>
+              <p class="text-body-sm text-muted tabular-nums mt-0.5">${formatINR(p.price)}</p>
+            </div>
+          </a>
+        `;
+      }).join('');
+
+      // Live Search Autocomplete
+      const searchInput = document.getElementById('global-search-input');
+      const searchDropdown = document.getElementById('global-search-dropdown');
+      const searchResults = document.getElementById('global-search-results');
+      function updateSearch(q) {
+        const term = q.trim().toLowerCase();
+        const matches = term ? CATALOG.filter(p => p.title.toLowerCase().includes(term) || p.category.toLowerCase().includes(term)) : CATALOG.slice(0, 3);
+        searchResults.innerHTML = matches.slice(0, 4).map(p => `
+          <a href="ProductDetail.html?id=${p.id}" class="flex items-center gap-3 p-1.5 rounded hover:bg-surface-container-low">
+            <img src="${p.img}" alt="${p.title}" class="w-10 h-12 object-cover rounded">
+            <div class="min-w-0 flex-1">
+              <p class="text-body-sm font-semibold text-espresso truncate">${p.title}</p>
+              <p class="text-label-sm text-muted tabular-nums">${formatINR(p.price)}</p>
+            </div>
+          </a>
+        `).join('');
+      }
+      searchInput.addEventListener('focus', () => {
+        updateSearch(searchInput.value);
+        searchDropdown.hidden = false;
+      });
+      searchInput.addEventListener('input', () => updateSearch(searchInput.value));
+      document.querySelectorAll('.search-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          searchInput.value = ch.textContent;
+          updateSearch(ch.textContent);
+        });
+      });
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('#global-search-input') && !e.target.closest('#global-search-dropdown')) {
+          searchDropdown.hidden = true;
+        }
+      });
+
+      // Newsletter
+      document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        document.getElementById('newsletter-msg').hidden = false;
+      });
+
+      // Social Proof Toast
+      const proofMessages = [
+        '4 people in Mumbai are viewing the Jaipur Lace Midi',
+        'Sold 2 mins ago in Bengaluru · Woven Rattan Tote',
+        'Ananya in Pune just built a 3-piece Coastal Set'
+      ];
+      let proofIdx = 0;
+      setInterval(() => {
+        proofIdx = (proofIdx + 1) % proofMessages.length;
+        document.getElementById('social-proof-text').textContent = proofMessages[proofIdx];
+      }, 20000);
+      document.getElementById('dismiss-social-toast').addEventListener('click', () => {
+        document.getElementById('social-proof-toast').hidden = true;
+      });
+
+      syncBadges();
+      renderVibeSection();
+    })();
+  </script>
+
+
+</body></html>

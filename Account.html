@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Orders — Linen &amp; Lace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#FAF7F2',
+        'card': '#FFFFFF',
+        'sand': '#E8E2D5',
+        'espresso': '#242220',
+        'muted': '#6F6A63',
+        'terracotta': '#B86B5A',
+        'on-terracotta': '#191715',
+        'terracotta-soft': '#FFEDE9',
+        'terracotta-deep': '#904B3C',
+        'on-terracotta-deep': '#FFFFFF',
+        'sage': '#6E7F6B',
+        'on-sage': '#091009',
+        'sage-soft': '#E3F6DE',
+        'sage-deep': '#3B4B39',
+        'on-sage-deep': '#FFFFFF',
+        'gold': '#C9A96E',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'primary': '#242220',
+        'on-primary': '#FFFFFF',
+        'surface': '#FAF7F2',
+        'on-surface': '#242220',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#EAE1D8',
+        'outline': '#E8E2D5',
+        'outline-variant': '#CEC5BD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="AuthAdmin.html" class="px-4 py-1.5 rounded-full border border-sand/30 bg-ivory/10 text-label-md text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">Seller Admin View</a>
+        <a href="Shop.html" class="px-4 py-1.5 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-ivory hover:text-espresso transition-colors text-label-md font-medium">Shop</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+    <!-- Sidebar -->
+    <aside class="lg:col-span-3 bg-card border border-sand rounded-lg p-5 space-y-2">
+      <div class="pb-4 mb-2 border-b border-sand">
+        <p class="font-headline text-headline-md text-espresso">Ananya Sharma</p>
+        <p class="text-body-sm text-muted">ananya@atelier.in</p>
+      </div>
+      <button type="button" data-acc-tab="orders" class="acc-tab w-full text-left px-4 py-2.5 rounded-full bg-espresso text-on-primary text-label-md">Order History</button>
+      <button type="button" data-acc-tab="coins" class="acc-tab w-full text-left px-4 py-2.5 rounded-full text-espresso hover:bg-surface-container-low text-label-md">Linen Coins Wallet</button>
+      <button type="button" data-acc-tab="profile" class="acc-tab w-full text-left px-4 py-2.5 rounded-full text-espresso hover:bg-surface-container-low text-label-md">Profile &amp; Vibe</button>
+      <button type="button" data-acc-tab="addresses" class="acc-tab w-full text-left px-4 py-2.5 rounded-full text-espresso hover:bg-surface-container-low text-label-md">Saved Addresses</button>
+      <button type="button" data-acc-tab="returns" class="acc-tab w-full text-left px-4 py-2.5 rounded-full text-espresso hover:bg-surface-container-low text-label-md">Returns &amp; Exchanges</button>
+    </aside>
+
+    <!-- Content -->
+    <section class="lg:col-span-9 space-y-6">
+      <!-- Order History -->
+      <div id="acc-panel-orders" class="space-y-4">
+        <h1 class="font-headline text-headline-lg text-espresso">Order History</h1>
+        <div id="orders-container" class="space-y-4"></div>
+      </div>
+
+      <!-- Loyalty Coins -->
+      <div id="acc-panel-coins" hidden class="bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Linen Coins Wallet</h2>
+        <div class="p-5 rounded-md bg-gold-soft border border-gold flex items-center justify-between">
+          <div>
+            <p class="text-label-sm text-on-gold uppercase">Available Balance</p>
+            <p class="font-headline text-display-md text-on-gold tabular-nums">480 Coins</p>
+          </div>
+          <span class="text-body-sm text-on-gold">1 Coin = ₹1 at Checkout</span>
+        </div>
+        <div class="divide-y divide-sand text-body-sm">
+          <div class="py-3 flex justify-between"><span>Monsoon Edit Order #LL-2026-4102</span><span class="text-sage-deep tabular-nums">+280 Coins</span></div>
+          <div class="py-3 flex justify-between"><span>Atelier Welcome Bonus</span><span class="text-sage-deep tabular-nums">+200 Coins</span></div>
+        </div>
+      </div>
+
+      <!-- Profile -->
+      <div id="acc-panel-profile" hidden class="bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Profile &amp; Preferences</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="block"><span class="text-label-sm text-muted">Full Name</span><input type="text" value="Ananya Sharma" class="mt-1 w-full rounded border border-sand bg-ivory px-3 py-2 text-body-md"></label>
+          <label class="block"><span class="text-label-sm text-muted">Email</span><input type="email" value="ananya@atelier.in" class="mt-1 w-full rounded border border-sand bg-ivory px-3 py-2 text-body-md"></label>
+        </div>
+        <p class="text-body-sm text-muted">Saved Style Vibe: <span id="saved-vibe-text" class="px-2.5 py-0.5 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm font-semibold">Artisanal</span></p>
+      </div>
+
+      <!-- Addresses -->
+      <div id="acc-panel-addresses" hidden class="bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Saved Addresses</h2>
+        <div class="p-4 rounded-md border border-sand bg-ivory">
+          <p class="font-title text-title-md text-espresso">Home (Default)</p>
+          <p class="text-body-sm text-muted mt-1">14 Koregaon Park Lane 5, Pune, Maharashtra 411001</p>
+        </div>
+      </div>
+
+      <!-- Returns -->
+      <div id="acc-panel-returns" hidden class="bg-card border border-sand rounded-lg p-6 space-y-3">
+        <h2 class="font-headline text-headline-lg text-espresso">Returns &amp; Exchanges</h2>
+        <p id="returns-status-text" class="text-body-md text-muted">No active return or exchange requests.</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      function readStore(k, f) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
+      const orders = readStore('ll_orders', [
+        { id: 'LL-2026-4102', date: 'Dec 12, 2026', total: 4899, status: 'Shipped', items: ['Jaipur Lace Midi Dress (M)'] }
+      ]);
+      const vibe = readStore('ll_vibe', 'Artisanal');
+      if (vibe) document.getElementById('saved-vibe-text').textContent = vibe;
+
+      const steps = ['Packed', 'Shipped', 'Out for Delivery', 'Delivered'];
+      document.getElementById('orders-container').innerHTML = orders.map(o => {
+        const idx = Math.max(0, steps.indexOf(o.status));
+        return `
+          <article class="bg-card border border-sand rounded-lg p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-sand pb-3">
+              <div>
+                <p class="font-title text-title-md text-espresso tabular-nums">Order ${o.id}</p>
+                <p class="text-body-sm text-muted">${o.date} · ${o.items.join(', ')}</p>
+              </div>
+              <span class="font-title text-title-md text-espresso tabular-nums">₹${Number(o.total).toLocaleString('en-IN')}</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 text-center">
+              ${steps.map((s, i) => `<div class="py-1.5 rounded-full text-label-sm ${i <= idx ? 'bg-terracotta-soft text-terracotta-deep font-semibold' : 'bg-surface-container-low text-muted'}">${s}</div>`).join('')}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.acc-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          const t = tab.dataset.accTab;
+          ['orders', 'coins', 'profile', 'addresses', 'returns'].forEach(p => { document.getElementById('acc-panel-' + p).hidden = p !== t; });
+          document.querySelectorAll('.acc-tab').forEach(b => {
+            b.className = b.dataset.accTab === t ? 'acc-tab w-full text-left px-4 py-2.5 rounded-full bg-espresso text-on-primary text-label-md' : 'acc-tab w-full text-left px-4 py-2.5 rounded-full text-espresso hover:bg-surface-container-low text-label-md';
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

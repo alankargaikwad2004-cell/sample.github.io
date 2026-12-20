@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Studio — Build Your Set | Linen &amp; Lace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#FAF7F2',
+        'card': '#FFFFFF',
+        'sand': '#E8E2D5',
+        'espresso': '#242220',
+        'muted': '#6F6A63',
+        'terracotta': '#B86B5A',
+        'on-terracotta': '#191715',
+        'terracotta-soft': '#FFEDE9',
+        'terracotta-deep': '#904B3C',
+        'on-terracotta-deep': '#FFFFFF',
+        'sage': '#6E7F6B',
+        'on-sage': '#091009',
+        'sage-soft': '#E3F6DE',
+        'sage-deep': '#3B4B39',
+        'on-sage-deep': '#FFFFFF',
+        'gold': '#C9A96E',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'primary': '#242220',
+        'on-primary': '#FFFFFF',
+        'surface': '#FAF7F2',
+        'on-surface': '#242220',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#EAE1D8',
+        'outline': '#E8E2D5',
+        'outline-variant': '#CEC5BD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="Shop.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Shop</a>
+        <a href="StyleStudio.html" class="text-label-lg text-terracotta-soft font-semibold">Style Studio</a>
+        <a href="Drops.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Drops</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="Wishlist.html" aria-label="Wishlist" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">favorite</span></a>
+        <a href="Cart.html" aria-label="Shopping Bag" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          <span id="nav-cart-badge" class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-8 pb-28">
+    <div class="mb-6">
+      <span class="text-label-sm text-terracotta-deep uppercase">Interactive Outfit Builder · 10% Set Discount</span>
+      <h1 class="font-headline text-display-md-mobile lg:text-display-md text-espresso">Build Your Linen &amp; Lace Set</h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Live Outfit Canvas -->
+      <section class="lg:col-span-6 bg-card border border-sand rounded-lg p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <p class="font-title text-title-md text-espresso">Live Atelier Flat-Lay</p>
+          <div class="flex items-center gap-2">
+            <button type="button" data-tone="bg-ivory" class="tone-btn px-3 py-1 rounded-full border border-espresso bg-ivory text-label-sm">Warm Ivory</button>
+            <button type="button" data-tone="bg-surface-container" class="tone-btn px-3 py-1 rounded-full border border-sand bg-surface-container text-label-sm">Sand Linen</button>
+            <button type="button" data-tone="bg-sage-soft" class="tone-btn px-3 py-1 rounded-full border border-sand bg-sage-soft text-label-sm">Sage Studio</button>
+          </div>
+        </div>
+
+        <div id="studio-canvas" class="bg-ivory border border-sand rounded-md p-6 min-h-[440px] grid grid-cols-2 gap-4 items-center transition-colors">
+          <div class="bg-card border border-sand rounded-md p-3 text-center">
+            <span class="text-label-sm text-muted block mb-1">Top / Base</span>
+            <img id="canvas-top-img" src="images/image_5.png" alt="Selected top" class="w-full h-40 object-cover rounded">
+            <p id="canvas-top-name" class="text-body-sm font-semibold text-espresso mt-2 truncate">Ivory Pure Linen Shirt</p>
+          </div>
+          <div class="bg-card border border-sand rounded-md p-3 text-center">
+            <span class="text-label-sm text-muted block mb-1">Bottoms</span>
+            <img id="canvas-bottom-img" src="images/image_16.png" alt="Selected bottoms" class="w-full h-40 object-cover rounded">
+            <p id="canvas-bottom-name" class="text-body-sm font-semibold text-espresso mt-2 truncate">Charcoal Wide-Leg Trousers</p>
+          </div>
+          <div class="bg-card border border-sand rounded-md p-3 text-center">
+            <span class="text-label-sm text-muted block mb-1">Woven Bag</span>
+            <img id="canvas-bag-img" src="images/image_7.png" alt="Selected bag" class="w-full h-36 object-cover rounded">
+            <p id="canvas-bag-name" class="text-body-sm font-semibold text-espresso mt-2 truncate">Woven Rattan &amp; Linen Tote</p>
+          </div>
+          <div class="bg-card border border-sand rounded-md p-3 text-center">
+            <span class="text-label-sm text-muted block mb-1">Jewelry / Scarf</span>
+            <img id="canvas-acc-img" src="images/image_12.png" alt="Selected accessory" class="w-full h-36 object-cover rounded">
+            <p id="canvas-acc-name" class="text-body-sm font-semibold text-espresso mt-2 truncate">Baroque Pearl Drop Earrings</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Mix-and-Match Selector Tabs -->
+      <section class="lg:col-span-6 bg-card border border-sand rounded-lg p-6 space-y-5">
+        <div class="flex flex-wrap gap-2 border-b border-sand pb-4">
+          <button type="button" data-slot="top" class="slot-tab px-4 py-2 rounded-full bg-espresso text-on-primary text-label-md">Top / Base</button>
+          <button type="button" data-slot="bottom" class="slot-tab px-4 py-2 rounded-full border border-sand text-espresso text-label-md">Bottoms</button>
+          <button type="button" data-slot="bag" class="slot-tab px-4 py-2 rounded-full border border-sand text-espresso text-label-md">Bags</button>
+          <button type="button" data-slot="acc" class="slot-tab px-4 py-2 rounded-full border border-sand text-espresso text-label-md">Scarves &amp; Jewelry</button>
+        </div>
+        <div id="studio-options-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Sticky Bottom Pricing Bar -->
+  <div class="fixed bottom-0 inset-x-0 z-30 bg-card border-t border-sand py-3.5 px-4 shadow-xl">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-6 tabular-nums">
+        <div>
+          <span class="text-label-sm text-muted block">Combined Retail</span>
+          <span id="studio-retail" class="text-body-lg text-muted line-through">₹11,896</span>
+        </div>
+        <div>
+          <span class="text-label-sm text-sage-deep block">10% Studio Set Savings</span>
+          <span id="studio-savings" class="text-body-lg font-semibold text-sage-deep">-₹1,190</span>
+        </div>
+        <div>
+          <span class="text-label-sm text-espresso block">Set Total</span>
+          <span id="studio-total" class="font-title text-title-lg text-espresso">₹10,706</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="studio-added-msg" hidden class="text-body-sm text-sage-deep font-semibold">4-piece set added to bag!</span>
+        <button id="buy-entire-look-btn" type="button" class="px-7 py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-lg hover:bg-espresso hover:text-on-primary transition-colors">Buy Entire Look (10% Off)</button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="30560a694b5db49e===../../images/prod_linen_shirt_ivory.jpg|||5949e21d8ad6e727===../../images/prod_terracotta_tunic.jpg|||420d0cbec7c730ff===../../images/prod_dusty_rose_blouse.jpg|||917d09a611afbbc3===../../images/prod_lace_midi_dress.jpg|||af7f8cfa9ea147ae===../../images/prod_charcoal_trousers.jpg|||85d16b4686c5901d===../../images/prod_sage_wrap_dress.jpg|||9a4eb506ca0a6d5d===../../images/prod_woven_rattan_tote.jpg|||7ccf95b892fabb0a===../../images/prod_pearl_drop_earrings.jpg|||e6af69adefe79ade===../../images/prod_handloomed_scarf.jpg|||5d6765728317c3e8===../../images/prod_heirloom_chain.jpg">
+    (function () {
+      const SLOTS = {
+        top: [
+          { id: 'll-01', name: 'Ivory Pure Linen Shirt', price: 2899, img: 'images/image_5.png' },
+          { id: 'll-03', name: 'Terracotta Flax Tunic', price: 3199, img: 'images/image_3.png' },
+          { id: 'll-12', name: 'Dusty Rose Lace Blouse', price: 2599, img: 'images/image_4.png' },
+          { id: 'll-02', name: 'Jaipur Lace Midi Dress', price: 4899, img: 'images/image_6.png' }
+        ],
+        bottom: [
+          { id: 'll-11', name: 'Charcoal Wide-Leg Trousers', price: 3299, img: 'images/image_16.png' },
+          { id: 'll-04', name: 'Botanical Sage Wrap Skirt', price: 4499, img: 'images/image_18.png' }
+        ],
+        bag: [
+          { id: 'll-05', name: 'Woven Rattan & Linen Tote', price: 3499, img: 'images/image_7.png' }
+        ],
+        acc: [
+          { id: 'll-07', name: 'Baroque Pearl Drop Earrings', price: 2199, img: 'images/image_12.png' },
+          { id: 'll-06', name: 'Hand-Loomed Striped Scarf', price: 1899, img: 'images/image_8.png' },
+          { id: 'll-09', name: 'Heirloom Herringbone Chain', price: 2699, img: 'images/image_10.png' }
+        ]
+      };
+      const chosen = { top: SLOTS.top[0], bottom: SLOTS.bottom[0], bag: SLOTS.bag[0], acc: SLOTS.acc[0] };
+      let activeSlot = 'top';
+
+      function readStore(k, f) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
+      function writeStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+      let cart = readStore('ll_cart', [{ id: 'll-01', size: 'M', color: 'Ivory', qty: 1 }]);
+      document.getElementById('nav-cart-badge').textContent = cart.reduce((s, x) => s + x.qty, 0);
+
+      function updatePricing() {
+        const retail = chosen.top.price + chosen.bottom.price + chosen.bag.price + chosen.acc.price;
+        const save = Math.round(retail * 0.1);
+        const total = retail - save;
+        document.getElementById('studio-retail').textContent = '₹' + retail.toLocaleString('en-IN');
+        document.getElementById('studio-savings').textContent = '-₹' + save.toLocaleString('en-IN');
+        document.getElementById('studio-total').textContent = '₹' + total.toLocaleString('en-IN');
+      }
+
+      function renderOptions() {
+        document.getElementById('studio-options-grid').innerHTML = SLOTS[activeSlot].map(item => {
+          const isSel = chosen[activeSlot].id === item.id;
+          return `
+            <button type="button" data-pick-id="${item.id}" class="text-left p-3 rounded-md border ${isSel ? 'border-2 border-espresso bg-ivory' : 'border-sand bg-card hover:border-espresso'} flex items-center gap-3">
+              <img src="${item.img}" alt="${item.name}" class="w-16 h-20 object-cover rounded">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-espresso truncate">${item.name}</p>
+                <p class="text-body-sm text-muted tabular-nums mt-0.5">₹${item.price.toLocaleString('en-IN')}</p>
+                ${isSel ? '<span class="inline-block mt-1 px-2 py-0.5 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm">On Canvas</span>' : ''}
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      document.querySelectorAll('.slot-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          activeSlot = tab.dataset.slot;
+          document.querySelectorAll('.slot-tab').forEach(t => {
+            t.className = t.dataset.slot === activeSlot ? 'slot-tab px-4 py-2 rounded-full bg-espresso text-on-primary text-label-md' : 'slot-tab px-4 py-2 rounded-full border border-sand text-espresso text-label-md';
+          });
+          renderOptions();
+        });
+      });
+
+      document.getElementById('studio-options-grid').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-pick-id]');
+        if (!btn) return;
+        const item = SLOTS[activeSlot].find(x => x.id === btn.dataset.pickId);
+        chosen[activeSlot] = item;
+        document.getElementById(`canvas-${activeSlot}-img`).src = item.img;
+        document.getElementById(`canvas-${activeSlot}-name`).textContent = item.name;
+        renderOptions();
+        updatePricing();
+      });
+
+      document.querySelectorAll('.tone-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const c = document.getElementById('studio-canvas');
+          c.className = `${btn.dataset.tone} border border-sand rounded-md p-6 min-h-[440px] grid grid-cols-2 gap-4 items-center transition-colors`;
+        });
+      });
+
+      document.getElementById('buy-entire-look-btn').addEventListener('click', () => {
+        Object.values(chosen).forEach(item => {
+          const ex = cart.find(c => c.id === item.id);
+          if (ex) ex.qty += 1; else cart.push({ id: item.id, size: 'M', color: 'Ivory', qty: 1 });
+        });
+        writeStore('ll_cart', cart);
+        writeStore('ll_coupon', 'SET10');
+        document.getElementById('nav-cart-badge').textContent = cart.reduce((s, x) => s + x.qty, 0);
+        document.getElementById('studio-added-msg').hidden = false;
+      });
+
+      renderOptions();
+      updatePricing();
+    })();
+  </script>
+
+
+</body></html>

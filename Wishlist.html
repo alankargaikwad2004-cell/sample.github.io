@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist — Linen &amp; Lace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#FAF7F2',
+        'card': '#FFFFFF',
+        'sand': '#E8E2D5',
+        'espresso': '#242220',
+        'muted': '#6F6A63',
+        'terracotta': '#B86B5A',
+        'on-terracotta': '#191715',
+        'terracotta-soft': '#FFEDE9',
+        'terracotta-deep': '#904B3C',
+        'on-terracotta-deep': '#FFFFFF',
+        'sage': '#6E7F6B',
+        'on-sage': '#091009',
+        'sage-soft': '#E3F6DE',
+        'sage-deep': '#3B4B39',
+        'on-sage-deep': '#FFFFFF',
+        'gold': '#C9A96E',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'primary': '#242220',
+        'on-primary': '#FFFFFF',
+        'surface': '#FAF7F2',
+        'on-surface': '#242220',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#EAE1D8',
+        'outline': '#E8E2D5',
+        'outline-variant': '#CEC5BD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="Shop.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Shop</a>
+        <a href="StyleStudio.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Style Studio</a>
+        <a href="Drops.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Drops</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="Account.html" aria-label="Account" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">person</span></a>
+        <a href="Cart.html" aria-label="Shopping Bag" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          <span id="nav-cart-badge" class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-10 space-y-8">
+    <div class="flex flex-wrap items-end justify-between gap-4 border-b border-sand pb-5">
+      <div>
+        <span class="text-label-sm text-muted uppercase">Your Saved Atelier</span>
+        <h1 class="font-headline text-display-md-mobile lg:text-display-md text-espresso">Wishlist <span id="wish-count" class="text-muted text-headline-md tabular-nums">(3)</span></h1>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="share-toast" hidden class="text-body-sm text-sage-deep font-semibold">Wishlist link copied!</span>
+        <button id="share-wishlist-btn" type="button" class="px-5 py-2.5 rounded-full border border-sand bg-card text-label-md text-espresso hover:border-espresso flex items-center gap-2">
+          <span class="material-symbols-outlined text-title-md">share</span>
+          Share Wishlist
+        </button>
+      </div>
+    </div>
+
+    <div id="wishlist-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </main>
+
+  <script data-stitch-original-script="30560a694b5db49e===../../images/prod_linen_shirt_ivory.jpg|||917d09a611afbbc3===../../images/prod_lace_midi_dress.jpg|||9a4eb506ca0a6d5d===../../images/prod_woven_rattan_tote.jpg|||7ccf95b892fabb0a===../../images/prod_pearl_drop_earrings.jpg">
+    (function () {
+      const CATALOG = [
+        { id: 'll-01', title: 'Ivory Pure Linen Shirt', price: 2899, img: 'images/image_5.png', badge: 'In Stock', badgeType: 'sage' },
+        { id: 'll-02', title: 'Jaipur Lace Midi Dress', price: 4899, img: 'images/image_6.png', badge: 'Only 2 left!', badgeType: 'terracotta' },
+        { id: 'll-05', title: 'Woven Rattan & Linen Tote', price: 3499, img: 'images/image_7.png', badge: 'Dropped ₹400 since you saved', badgeType: 'sage' },
+        { id: 'll-07', title: 'Baroque Pearl Drop Earrings', price: 2199, img: 'images/image_12.png', badge: 'Out of Stock', badgeType: 'oos' }
+      ];
+      function readStore(k, f) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
+      function writeStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+      let wishlist = readStore('ll_wishlist', ['ll-02', 'll-05', 'll-07']);
+      let cart = readStore('ll_cart', [{ id: 'll-01', size: 'M', color: 'Ivory', qty: 1 }]);
+
+      function syncBadges() {
+        document.getElementById('nav-cart-badge').textContent = cart.reduce((s, x) => s + x.qty, 0);
+        document.getElementById('wish-count').textContent = `(${wishlist.length})`;
+      }
+
+      function render() {
+        syncBadges();
+        const grid = document.getElementById('wishlist-grid');
+        if (!wishlist.length) {
+          grid.innerHTML = '<div class="col-span-full text-center py-16 bg-card border border-sand rounded-md"><p class="font-headline text-headline-md text-espresso">Your wishlist is empty</p><a href="Shop.html" class="inline-block mt-4 px-6 py-2.5 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary text-label-lg transition-colors">Explore Boutique</a></div>';
+          return;
+        }
+        grid.innerHTML = wishlist.map(id => {
+          const p = CATALOG.find(x => x.id === id) || CATALOG[0];
+          const badgeClass = p.badgeType === 'terracotta' ? 'bg-terracotta-deep text-on-terracotta-deep' : p.badgeType === 'sage' ? 'bg-sage-soft text-sage-deep' : 'bg-espresso text-on-primary';
+          return `
+            <article class="bg-card border border-sand rounded-md overflow-hidden flex flex-col">
+              <div class="relative h-72">
+                <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover">
+                <button type="button" data-remove-wish="${p.id}" aria-label="Remove from wishlist" class="absolute top-3 right-3 w-8 h-8 rounded-full bg-card/95 border border-sand flex items-center justify-center text-espresso">
+                  <span class="material-symbols-outlined text-title-md">close</span>
+                </button>
+                <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-full ${badgeClass} text-label-sm">${p.badge}</span>
+              </div>
+              <div class="p-4 flex-1 flex flex-col justify-between gap-3">
+                <div>
+                  <h2 class="font-title text-title-md text-espresso">${p.title}</h2>
+                  <p class="text-body-md font-semibold text-espresso tabular-nums mt-1">₹${p.price.toLocaleString('en-IN')}</p>
+                </div>
+                ${p.badgeType === 'oos'
+                  ? `<button type="button" data-notify="${p.id}" class="w-full py-2.5 rounded-full border border-espresso text-label-md text-espresso hover:bg-espresso hover:text-on-primary transition-colors">Notify Me</button>`
+                  : `<button type="button" data-move-bag="${p.id}" class="w-full py-2.5 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-md hover:bg-espresso hover:text-on-primary transition-colors">Move to Bag</button>`
+                }
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('wishlist-grid').addEventListener('click', (e) => {
+        const rem = e.target.closest('[data-remove-wish]');
+        if (rem) {
+          wishlist = wishlist.filter(x => x !== rem.dataset.removeWish);
+          writeStore('ll_wishlist', wishlist);
+          render();
+          return;
+        }
+        const move = e.target.closest('[data-move-bag]');
+        if (move) {
+          const id = move.dataset.moveBag;
+          cart.push({ id, size: 'M', color: 'Ivory', qty: 1 });
+          wishlist = wishlist.filter(x => x !== id);
+          writeStore('ll_cart', cart);
+          writeStore('ll_wishlist', wishlist);
+          render();
+          return;
+        }
+        const notify = e.target.closest('[data-notify]');
+        if (notify) {
+          notify.textContent = 'Restock Alert Active';
+        }
+      });
+
+      document.getElementById('share-wishlist-btn').addEventListener('click', () => {
+        document.getElementById('share-toast').hidden = false;
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

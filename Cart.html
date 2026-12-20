@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Linen &amp; Lace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#FAF7F2',
+        'card': '#FFFFFF',
+        'sand': '#E8E2D5',
+        'espresso': '#242220',
+        'muted': '#6F6A63',
+        'terracotta': '#B86B5A',
+        'on-terracotta': '#191715',
+        'terracotta-soft': '#FFEDE9',
+        'terracotta-deep': '#904B3C',
+        'on-terracotta-deep': '#FFFFFF',
+        'sage': '#6E7F6B',
+        'on-sage': '#091009',
+        'sage-soft': '#E3F6DE',
+        'sage-deep': '#3B4B39',
+        'on-sage-deep': '#FFFFFF',
+        'gold': '#C9A96E',
+        'on-gold': '#261900',
+        'gold-soft': '#FFEFD6',
+        'primary': '#242220',
+        'on-primary': '#FFFFFF',
+        'surface': '#FAF7F2',
+        'on-surface': '#242220',
+        'surface-container-low': '#F3F0EB',
+        'surface-container': '#EAE1D8',
+        'outline': '#E8E2D5',
+        'outline-variant': '#CEC5BD',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="Shop.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Continue Shopping</a>
+        <a href="Wishlist.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Wishlist</a>
+      </nav>
+      <a href="Account.html" aria-label="Account" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">person</span></a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-10">
+    <h1 class="font-headline text-display-md-mobile lg:text-display-md text-espresso mb-8">Your Shopping Bag</h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Cart Items -->
+      <section id="cart-items-list" class="lg:col-span-7 space-y-4"></section>
+
+      <!-- Right: Order Summary Panel -->
+      <aside class="lg:col-span-5 bg-card border border-sand rounded-lg p-6 space-y-5">
+        <!-- Free Shipping Meter -->
+        <div class="p-4 rounded-md bg-surface-container-low border border-sand">
+          <p id="cart-ship-msg" class="text-body-sm font-medium text-espresso mb-2"></p>
+          <div class="w-full h-2 bg-sand rounded-full overflow-hidden">
+            <div id="cart-ship-bar" class="h-full bg-sage transition-all duration-surface-enter" style="width: 100%;"></div>
+          </div>
+        </div>
+
+        <!-- Coupons -->
+        <div class="border-t border-sand pt-4">
+          <p class="text-label-md text-espresso mb-2">Coupons &amp; Atelier Offers</p>
+          <div class="flex gap-2 mb-3">
+            <input id="coupon-input" type="text" placeholder="Enter code (e.g. LINEN10)" class="flex-1 rounded-full border border-sand bg-ivory px-4 py-2 text-body-sm focus:border-espresso focus:ring-0">
+            <button id="apply-coupon-btn" type="button" class="px-5 py-2 rounded-full bg-espresso text-on-primary text-label-md">Apply</button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-code="LINEN10" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">LINEN10 (10% Off)</button>
+            <button type="button" data-code="SET10" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">SET10 (Studio 10%)</button>
+            <button type="button" data-code="FREESHIP" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">FREESHIP</button>
+          </div>
+          <p id="coupon-status" class="text-body-sm text-sage-deep mt-2"></p>
+        </div>
+
+        <!-- Gift & Keepsake Packaging Toggle -->
+        <div class="border-t border-sand pt-4">
+          <label class="flex items-center justify-between gap-3 cursor-pointer">
+            <div>
+              <p class="text-label-md text-espresso">Wrap in Signature Linen Pouch &amp; Wax-Sealed Note</p>
+              <p class="text-body-sm text-muted">Hand-stamped antique gold seal (+₹150)</p>
+            </div>
+            <input id="gift-toggle" type="checkbox" class="rounded border-sand text-espresso focus:ring-0">
+          </label>
+          <div id="gift-box" hidden class="mt-3 space-y-3">
+            <textarea id="gift-message" maxlength="150" rows="2" placeholder="Write your keepsake note (max 150 chars)..." class="w-full rounded-md border border-sand bg-ivory p-3 text-body-sm focus:border-espresso focus:ring-0"></textarea>
+            <div class="p-4 rounded-md bg-ivory border border-sand text-center">
+              <span class="inline-block w-6 h-6 rounded-full bg-gold text-on-gold text-label-sm leading-6 mb-1">L&amp;L</span>
+              <p id="gift-preview-text" class="font-headline italic text-body-lg text-espresso">Your handwritten note will appear here...</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Breakdown -->
+        <div class="border-t border-sand pt-4 space-y-2 text-body-md tabular-nums">
+          <div class="flex justify-between"><span class="text-muted">Bag Total</span><span id="sum-subtotal">₹0</span></div>
+          <div class="flex justify-between"><span class="text-muted">Coupon Discount</span><span id="sum-discount" class="text-sage-deep">-₹0</span></div>
+          <div class="flex justify-between"><span class="text-muted">Gift Packaging</span><span id="sum-gift">₹0</span></div>
+          <div class="flex justify-between"><span class="text-muted">Shipping</span><span id="sum-shipping">₹0</span></div>
+          <div class="flex justify-between pt-3 border-t border-sand font-title text-title-lg text-espresso">
+            <span>Grand Total</span>
+            <span id="sum-total">₹0</span>
+          </div>
+        </div>
+
+        <a href="Checkout.html" class="block w-full py-3.5 rounded-full bg-terracotta-deep text-center text-on-terracotta-deep text-label-lg hover:bg-espresso hover:text-on-primary transition-colors">Proceed to Checkout</a>
+      </aside>
+    </div>
+  </main>
+
+  <script data-stitch-original-script="30560a694b5db49e===../../images/prod_linen_shirt_ivory.jpg|||917d09a611afbbc3===../../images/prod_lace_midi_dress.jpg|||5949e21d8ad6e727===../../images/prod_terracotta_tunic.jpg|||85d16b4686c5901d===../../images/prod_sage_wrap_dress.jpg|||9a4eb506ca0a6d5d===../../images/prod_woven_rattan_tote.jpg|||e6af69adefe79ade===../../images/prod_handloomed_scarf.jpg|||7ccf95b892fabb0a===../../images/prod_pearl_drop_earrings.jpg">
+    (function () {
+      const CATALOG = [
+        { id: 'll-01', title: 'Ivory Pure Linen Shirt', price: 2899, material: '100% Pure Linen', img: 'images/image_5.png' },
+        { id: 'll-02', title: 'Jaipur Lace Midi Dress', price: 4899, material: 'Hand-Embroidered Lace', img: 'images/image_6.png' },
+        { id: 'll-03', title: 'Terracotta Flax Tunic', price: 3199, material: '100% Pure Linen', img: 'images/image_3.png' },
+        { id: 'll-04', title: 'Botanical Sage Wrap Dress', price: 4499, material: '100% Pure Linen', img: 'images/image_18.png' },
+        { id: 'll-05', title: 'Woven Rattan & Linen Tote', price: 3499, material: 'Woven Rattan', img: 'images/image_7.png' },
+        { id: 'll-06', title: 'Hand-Loomed Striped Scarf', price: 1899, material: 'Cotton Blend', img: 'images/image_8.png' },
+        { id: 'll-07', title: 'Baroque Pearl Drop Earrings', price: 2199, material: 'Sterling Silver', img: 'images/image_12.png' }
+      ];
+      function readStore(k, f) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } }
+      function writeStore(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+      let cart = readStore('ll_cart', [{ id: 'll-01', size: 'M', color: 'Ivory', qty: 1 }]);
+      let appliedCoupon = readStore('ll_coupon', '');
+      let giftEnabled = readStore('ll_gift_on', false);
+      let giftMsg = readStore('ll_gift_msg', '');
+
+      const fmt = n => '₹' + Number(n).toLocaleString('en-IN');
+
+      function render() {
+        const list = document.getElementById('cart-items-list');
+        let subtotal = 0;
+        if (!cart.length) {
+          list.innerHTML = '<div class="bg-card border border-sand rounded-md p-10 text-center"><p class="font-headline text-headline-md text-espresso">Your shopping bag is empty</p><a href="Shop.html" class="inline-block mt-4 px-6 py-2.5 rounded-full bg-primary text-on-primary text-label-lg">Explore Boutique</a></div>';
+        } else {
+          list.innerHTML = cart.map((item, idx) => {
+            const p = CATALOG.find(x => x.id === item.id) || CATALOG[0];
+            subtotal += p.price * item.qty;
+            return `
+              <article class="bg-card border border-sand rounded-md p-4 flex gap-4">
+                <img src="${p.img}" alt="${p.title}" class="w-24 h-32 object-cover rounded">
+                <div class="flex-1 flex flex-col justify-between">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <span class="text-label-sm text-sage-deep">${p.material}</span>
+                      <h2 class="font-title text-title-md text-espresso">${p.title}</h2>
+                    </div>
+                    <button type="button" data-del="${idx}" aria-label="Remove item" class="text-muted hover:text-espresso"><span class="material-symbols-outlined">close</span></button>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3 my-2">
+                    <select data-sz-idx="${idx}" aria-label="Select size" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      ${['XS', 'S', 'M', 'L', 'XL'].map(s => `<option ${item.size === s ? 'selected' : ''}>${s}</option>`).join('')}
+                    </select>
+                    <select data-col-idx="${idx}" aria-label="Select color" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      ${['Ivory', 'Sand', 'Terracotta', 'Sage'].map(c => `<option ${item.color === c ? 'selected' : ''}>${c}</option>`).join('')}
+                    </select>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <div class="inline-flex items-center border border-sand rounded-full">
+                      <button type="button" data-qty="${idx}" data-d="-1" class="px-3 py-1 text-body-md">-</button>
+                      <span class="px-2 text-body-sm tabular-nums">${item.qty}</span>
+                      <button type="button" data-qty="${idx}" data-d="1" class="px-3 py-1 text-body-md">+</button>
+                    </div>
+                    <span class="font-title text-title-md text-espresso tabular-nums">${fmt(p.price * item.qty)}</span>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('');
+        }
+
+        const discount = (appliedCoupon === 'LINEN10' || appliedCoupon === 'SET10') ? Math.round(subtotal * 0.1) : 0;
+        const giftFee = giftEnabled && subtotal > 0 ? 150 : 0;
+        const shipping = (subtotal >= 2999 || appliedCoupon === 'FREESHIP' || subtotal === 0) ? 0 : 149;
+        const total = Math.max(0, subtotal - discount + giftFee + shipping);
+
+        document.getElementById('sum-subtotal').textContent = fmt(subtotal);
+        document.getElementById('sum-discount').textContent = '-' + fmt(discount);
+        document.getElementById('sum-gift').textContent = fmt(giftFee);
+        document.getElementById('sum-shipping').textContent = shipping === 0 ? 'FREE' : fmt(shipping);
+        document.getElementById('sum-total').textContent = fmt(total);
+
+        const pct = Math.min(100, Math.round((subtotal / 2999) * 100));
+        document.getElementById('cart-ship-bar').style.width = pct + '%';
+        document.getElementById('cart-ship-msg').textContent = subtotal >= 2999 ? 'Free Express Shipping unlocked!' : `Add ${fmt(2999 - subtotal)} more for Free Express Shipping`;
+        if (appliedCoupon) document.getElementById('coupon-status').textContent = `Applied: ${appliedCoupon}`;
+      }
+
+      document.getElementById('cart-items-list').addEventListener('click', (e) => {
+        const del = e.target.closest('[data-del]');
+        if (del) { cart.splice(Number(del.dataset.del), 1); writeStore('ll_cart', cart); render(); return; }
+        const q = e.target.closest('[data-qty]');
+        if (q) {
+          const i = Number(q.dataset.qty);
+          cart[i].qty += Number(q.dataset.d);
+          if (cart[i].qty <= 0) cart.splice(i, 1);
+          writeStore('ll_cart', cart);
+          render();
+        }
+      });
+
+      document.getElementById('cart-items-list').addEventListener('change', (e) => {
+        if (e.target.dataset.szIdx !== undefined) {
+          cart[Number(e.target.dataset.szIdx)].size = e.target.value;
+          writeStore('ll_cart', cart);
+        }
+        if (e.target.dataset.colIdx !== undefined) {
+          cart[Number(e.target.dataset.colIdx)].color = e.target.value;
+          writeStore('ll_cart', cart);
+        }
+      });
+
+      document.querySelectorAll('.coupon-chip').forEach(ch => {
+        ch.addEventListener('click', () => {
+          appliedCoupon = ch.dataset.code;
+          document.getElementById('coupon-input').value = appliedCoupon;
+          writeStore('ll_coupon', appliedCoupon);
+          render();
+        });
+      });
+      document.getElementById('apply-coupon-btn').addEventListener('click', () => {
+        appliedCoupon = document.getElementById('coupon-input').value.trim().toUpperCase();
+        writeStore('ll_coupon', appliedCoupon);
+        render();
+      });
+
+      const giftToggle = document.getElementById('gift-toggle');
+      const giftBox = document.getElementById('gift-box');
+      const giftInput = document.getElementById('gift-message');
+      giftToggle.checked = giftEnabled;
+      giftBox.hidden = !giftEnabled;
+      giftInput.value = giftMsg;
+      if (giftMsg) document.getElementById('gift-preview-text').textContent = giftMsg;
+
+      giftToggle.addEventListener('change', () => {
+        giftEnabled = giftToggle.checked;
+        giftBox.hidden = !giftEnabled;
+        writeStore('ll_gift_on', giftEnabled);
+        render();
+      });
+      giftInput.addEventListener('input', () => {
+        giftMsg = giftInput.value;
+        document.getElementById('gift-preview-text').textContent = giftMsg || 'Your handwritten note will appear here...';
+        writeStore('ll_gift_msg', giftMsg);
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
